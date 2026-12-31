@@ -3,6 +3,10 @@
 All notable changes are written here. This project follows [semantic versioning](https://semver.org). Before 1.0, a minor version can change how
 things are drawn.
 
+## Unreleased
+
+- The README in Turkish.
+
 ## 0.1.0 (2026-12-26)
 
 The first public version.
